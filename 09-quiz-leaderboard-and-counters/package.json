@@ -1,5 +1,5 @@
 {
-  "name": "08-live-admin-notification-pub-sub",
+  "name": "09-quiz-leaderboard-and-counters",
   "version": "0.0.1",
   "private": true,
   "type": "module",
